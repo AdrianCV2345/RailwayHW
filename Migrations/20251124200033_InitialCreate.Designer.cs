@@ -12,7 +12,7 @@ using ta.Data;
 namespace ta.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20251121210154_InitialCreate")]
+    [Migration("20251124200033_InitialCreate")]
     partial class InitialCreate
     {
         /// <inheritdoc />
